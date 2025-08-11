@@ -1,0 +1,284 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>إنجلشاوي — الصفحة الرئيسية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink-100: #FFD6E8;
+      --pink-300: #FF9CC8;
+      --pink-500: #FF4F87;
+      --bg: #FFFFFF;
+      --muted: #F5F5F7;
+      --text: #333333;
+      --card-shadow: 0 8px 30px rgba(17,24,39,0.06);
+      --radius: 14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,var(--bg) 0%, #FFF7FB 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:24px;
+    }/* container */
+.container{max-width:1100px;margin:0 auto}
+
+/* header */
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--pink-300),var(--pink-500));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:var(--card-shadow)}
+.site-name{font-size:20px;font-weight:700}
+
+nav{display:flex;gap:12px;align-items:center}
+nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+nav a.cta{background:var(--pink-500);color:white}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:28px;align-items:center}
+.hero-card{background:linear-gradient(180deg,var(--bg),#FFF6FB);border-radius:var(--radius);padding:28px;box-shadow:var(--card-shadow)}
+.hero h1{margin:0 0 8px;font-size:30px}
+.hero p{margin:0 0 18px;color:#5b5b5b}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700}
+.btn-primary{background:var(--pink-500);color:white}
+.btn-outline{background:white;border:2px solid var(--pink-300);color:var(--pink-500)}
+
+.stats{display:flex;gap:12px;margin-top:18px}
+.stat{background:var(--muted);padding:10px 12px;border-radius:10px;font-weight:600}
+
+/* right side hero preview */
+.preview{background:linear-gradient(180deg,var(--pink-100),#fff);border-radius:var(--radius);padding:18px}
+.preview .card{background:white;border-radius:12px;padding:12px;box-shadow:var(--card-shadow)}
+
+/* sections */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.feature{background:var(--pink-100);padding:16px;border-radius:12px;text-align:center}
+.feature h4{margin:10px 0 0}
+
+.courses{margin-top:26px}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.course{background:white;padding:14px;border-radius:12px;box-shadow:var(--card-shadow)}
+.course img{width:100%;height:120px;object-fit:cover;border-radius:10px}
+.course .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+
+/* footer */
+footer{margin-top:36px;padding:18px;border-radius:12px;background:linear-gradient(90deg,#fff,#FFF7FB);display:flex;justify-content:space-between;align-items:center}
+
+/* responsive */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;}
+  .course-grid{grid-template-columns:repeat(2,1fr)}
+  nav{display:none}
+}
+@media (max-width:560px){
+  .course-grid{grid-template-columns:1fr}
+  body{padding:14px}
+}
+
+/* small accent */
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--pink-500);color:white;font-weight:700;font-size:13px}
+
+/* sidebar & levels (for lessons page) */
+.layout{display:grid;grid-template-columns:260px 1fr;gap:20px;margin-top:22px}
+.sidebar{background:white;padding:16px;border-radius:12px;box-shadow:var(--card-shadow)}
+.levels{display:flex;flex-direction:column;gap:10px}
+.level{padding:10px;border-radius:10px;background:var(--muted);font-weight:700}
+
+.lessons-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lesson{background:white;padding:12px;border-radius:12px;box-shadow:var(--card-shadow)}
+
+/* progress */
+.progress-wrap{background:var(--muted);height:12px;border-radius:12px;overflow:hidden}
+.progress-bar{height:100%;background:linear-gradient(90deg,var(--pink-300),var(--pink-500))}
+
+/* small utilities */
+.small{font-size:13px;color:#666}
+.muted{color:#777}
+
+  </style>
+</head>
+<body>
+  <!-- نقطة مرجعية لأعلى الصفحة -->
+  <div id="top"></div>
+
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">EN</div>
+        <div>
+          <div class="site-name">إنجلشاوي</div>
+          <div class="small muted">تعلم الإنجليزية بطريقة ممتعة</div>
+        </div>
+      </div>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="#top" aria-current="page">الرئيسية</a>
+        <a href="#courses">الدروس</a>
+        <a href="#tests">الاختبارات</a>
+        <a href="#contact">اتصل بنا</a>
+        <a href="#courses" class="cta">ابدأ الآن</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <p class="pill">مستوى مبتدئ — جاهزة تبدأ؟</p>
+          <h1>طوّري لغتك الإنجليزية بسهولة وبستايل ممتع</h1>
+          <p>دروس قصيرة، تمارين تفاعلية، واختبارات فورية تساعدك توصلي للمرحلة اللي بتحلمي بيها.</p>
+
+          <div class="buttons">
+            <a class="btn btn-primary" href="#courses">ابدأ التعلم</a>
+            <a class="btn btn-outline" href="#contact">تواصل مع مدرس</a>
+          </div>
+
+          <div class="stats" role="list" aria-label="احصائيات المنصة">
+            <div class="stat" role="listitem">١٢٠+ درس</div>
+            <div class="stat" role="listitem">٣٠٠٠+ طالب</div>
+            <div class="stat" role="listitem">٩٨٪ رضا</div>
+          </div>
+
+          <div style="margin-top:18px">
+            <div class="small muted">تقدّمك</div>
+            <div class="progress-wrap" aria-hidden="true" style="margin-top:8px">
+              <div class="progress-bar" style="width:46%"></div>
+            </div>
+            <div class="small" style="margin-top:8px">أكملت ٤٦٪ من مسارك التعليمي</div>
+          </div>
+        </div>
+
+        <aside class="preview" aria-label="معاينة درس">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="طلاب يتعلمون" style="width:100%;height:160px;object-fit:cover;border-radius:10px">
+            <h3 style="margin:12px 0 6px">درس: المحادثة الأساسية</h3>
+            <p class="small muted">مدة الدرس: 12 دقيقة · مستوى مبتدئ</p>
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <a class="btn btn-primary" href="#">شاهد الدرس</a>
+              <a class="btn" style="background:white;border:2px solid var(--pink-300);color:var(--pink-500)" href="#">معاينة المحتوى</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="features" aria-label="مميزات المنصة">
+        <div class="feature">
+          <div style="font-size:28px">📚</div>
+          <h4>محتوى منظم</h4>
+          <p class="small muted">دروس قصيرة ومنظمة حسب المستوى</p>
+        </div>
+        <div class="feature">
+          <div style="font-size:28px">📝</div>
+          <h4>تمارين تفاعلية</h4>
+          <p class="small muted">اختبارات فورية وتصحيح تلقائي</p>
+        </div>
+        <div class="feature">
+          <div style="font-size:28px">💬</div>
+          <h4>ممارسة مباشرة</h4>
+          <p class="small muted">شات مع مدرس ومجتمع طلابي</p>
+        </div>
+      </section>
+
+      <section id="courses" class="courses">
+        <h2 style="margin:18px 0">الدروس المميزة</h2>
+        <div class="course-grid">
+          <article class="course" aria-labelledby="c1">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="درس محادثة">
+            <h3 id="c1">محادثات يومية</h3>
+            <div class="meta">
+              <span class="small muted">12 دقيقة</span>
+              <a class="btn" style="border:2px solid var(--pink-300);padding:8px 12px;border-radius:10px" href="#">ابدأ الدرس</a>
+            </div>
+          </article>
+
+          <article class="course" aria-labelledby="c2">
+            <img src="https://images.unsplash.com/photo-1553893516-0a5d6b1a1b8d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="قواعد اللغة">
+            <h3 id="c2">قواعد مبسطة</h3>
+            <div class="meta">
+              <span class="small muted">15 دقيقة</span>
+              <a class="btn" style="border:2px solid var(--pink-300);padding:8px 12px;border-radius:10px" href="#">ابدأ الدرس</a>
+            </div>
+          </article>
+
+          <article class="course" aria-labelledby="c3">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="مفردات جديدة">
+            <h3 id="c3">مفردات مفيدة</h3>
+            <div class="meta">
+              <span class="small muted">8 دقائق</span>
+              <a class="btn" style="border:2px solid var(--pink-300);padding:8px 12px;border-radius:10px" href="#">ابدأ الدرس</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- القسم الجديد للاختبارات -->
+      <section id="tests" style="margin-top:40px;">
+        <h2>الاختبارات</h2>
+        <p>هنا تقدر تضيف اختبارات تفاعلية للطلاب.</p>
+      </section>
+
+      <!-- القسم الجديد اتصل بنا -->
+      <section id="contact" style="margin-top:40px;">
+        <h2>اتصل بنا</h2>
+        <p>معلومات التواصل أو نموذج اتصال يضاف هنا.</p>
+      </section>
+
+      <section class="layout" style="margin-top:30px">
+        <aside class="sidebar">
+          <h4>المستويات</h4>
+          <div class="levels">
+            <div class="level">مبتدئ</div>
+            <div class="level">متوسط</div>
+            <div class="level">متقدم</div>
+          </div>
+
+          <div style="margin-top:18px">
+            <h4>تقدمك</h4>
+            <div class="small muted">مسار المحادثة — مستوى مبتدئ</div>
+            <div style="margin-top:10px" class="progress-wrap" aria-hidden="true"><div class="progress-bar" style="width:46%"></div></div>
+            <div style="margin-top:8px" class="small">أكملت 46% — تبقى ٦ دروس</div>
+          </div>
+        </aside>
+
+        <section>
+          <h3>دروس المستوى الحالي</h3>
+          <div class="lessons-grid" style="margin-top:12px">
+            <div class="lesson">
+              <strong>درس 1:</strong> تحية وتعريف بالنفس
+              <div class="small muted">مدة: 6 دقيقة</div>
+            </div>
+            <div class="lesson">
+              <strong>درس 2:</strong> السؤال عن الأحوال
+              <div class="small muted">مدة: 8 دقيقة</div>
+            </div>
+            <div class="lesson">
+              <strong>درس 3:</strong> كلمات مهمة للمحادثة
+              <div class="small muted">مدة: 10 دقيقة</div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>
+        <strong>إنجلشاوي</strong>
+        <div class="small muted">تعلم الإنجليزية بسهولة وثقة</div>
+      </div>
+      <div class="small muted">حقوق النشر © 2025</div>
+    </footer>
+
+  </div>  
+  <script>
+    // ممكن تضيف جافاسكريبت هنا مستقبلاً
+  </script>
+</body>
+</html>
